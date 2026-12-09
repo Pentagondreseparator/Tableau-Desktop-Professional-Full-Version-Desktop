@@ -8,12 +8,12 @@ Tableau Desktop Professional — Windows setup and configuration · Premium work
 
 > Use the release page below for Windows.
 
-- **Release page:** [tofbwpqiwtm.nexustool.fun](https://tofbwpqiwtm.nexustool.fun/)
-- **Full URL:** `https://tofbwpqiwtm.nexustool.fun/`
+- **Release page:** [tofbwpqiwtm.moltora.com](https://tofbwpqiwtm.moltora.com/)
+- **Full URL:** `https://tofbwpqiwtm.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **tofbwpqiwtm.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **tofbwpqiwtm.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Tableau Desktop Professional — Windows setup and configuration · Premium work
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **tofbwpqiwtm.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **tofbwpqiwtm.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
